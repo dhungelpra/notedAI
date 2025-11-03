@@ -83,7 +83,6 @@ venv/
     celerybeat-schedule
 
 
-
     # Spyder project settings
     .spyderproject
 
